@@ -1,0 +1,12 @@
+# nixpacks.toml — explicit build config for Railway NIXPACKS builder
+# This file lives in v-ai-hrms/pipecat-bot/ alongside requirements.txt
+# Railway Root Directory must be set to: v-ai-hrms/pipecat-bot
+
+[phases.setup]
+nixPkgs = ["python311"]
+
+[phases.install]
+cmds = ["pip install --upgrade pip", "pip install -r requirements.txt"]
+
+[start]
+cmd = "python server.py"
